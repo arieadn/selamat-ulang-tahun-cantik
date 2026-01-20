@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Ulang Tahun, Sayang 💖</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+      text-align: center;
+      color: #4a2c2a;
+    }
+    .card {
+      background: rgba(255,255,255,0.95);
+      padding: 32px 26px;
+      border-radius: 20px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+      max-width: 420px;
+      width: 90%;
+    }
+    h1 {
+      margin-bottom: 8px;
+      font-size: 28px;
+    }
+    .name {
+      font-weight: 700;
+      font-size: 22px;
+      color: #e75480;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.7;
+      margin: 10px 0;
+    }
+    .heart {
+      font-size: 36px;
+      animation: pulse 1.6s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+    button {
+      margin-top: 18px;
+      padding: 12px 22px;
+      border: none;
+      border-radius: 999px;
+      background: #e75480;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+      box-shadow: 0 8px 18px rgba(231,84,128,0.35);
+    }
+    button:hover {
+      background: #d9436f;
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 12px 24px rgba(231,84,128,0.45);
+    }
+    .hidden { display: none; }
+    .music {
+      margin-top: 16px;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .note {
+      font-size: 13px;
+      opacity: 0.8;
+      margin-top: 6px;
+    }
+    #photo img {
+      margin-top: 14px;
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    
+    .wa:hover { opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="heart">💗</div>
+    <h1>Selamat Ulang Tahun</h1>
+    <p>Untuk <span class="name">💕💕SERIL LIDIA CANTIIKKUUW💕💕</span></p>
+    <p>
+      Di hari istimewa ini, aku cuma mau bilang:
+      semoga langkahmu selalu ringan, senyummu makin sering,
+      dan hatimu selalu dipenuhi hal-hal yang membuatmu bahagia.
+    </p>
+    <button onclick="showSurprise()">💌 Klik di sini ya sayang 💌</button>
+
+    
+
+    <p id="surprise" class="hidden">
+      Terima kasih sudah hadir dan memberi warna.
+      Semoga tahun ini mempertemukanmu dengan lebih banyak alasan untuk tersenyum.
+      Aku bangga sama kamu. LOVE U💕💕💕💕
+    </p>
+
+    <div id="photo" class="hidden">
+      <img src="foto-kita.jpg" alt="Foto Kenangan" />
+      <div class="note">Foto kecil, tapi perasaannya besar 💖</div>
+    </div>
+
+    <div id="music" class="music hidden">
+      <!-- Musik: Menawan - Adrian Khalif (YouTube embed) -->
+      <iframe
+        width="100%"
+        height="80"
+        src="https://www.youtube.com/embed/7w0p3v6XxJQ?autoplay=1&mute=1&controls=1"
+        title="Menawan - Adrian Khalif"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+      <div class="note">Putar lagunya biar suasananya makin hangat ✨</div>
+    </div>
+  </div>
+
+  <script>
+    function showSurprise() {
+      document.getElementById('surprise').classList.remove('hidden');
+      document.getElementById('music').classList.remove('hidden');
+      document.getElementById('photo').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
